@@ -5,4 +5,5 @@
 3. Update action.
 4. Destroy action.
 5. Error handling for all AJAX actions.
-6. Will add side by side.
+6. Create the master color module or use existing Color Gems.
+7. Will add side by side.
